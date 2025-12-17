@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos | Oumra Prestige</title>
+
+  <!-- BOOTSTRAP CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- GOOGLE FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      padding-top: 72px;
+    }
+
+    /* NAVBAR */
+    .navbar-brand span {
+      font-weight: 700;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0,0,0,0.85)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('omra.webp') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-top: 15px;
+    }
+   
+    /* IMAGE MISSION */
+    .mission-img {
+      max-width: 520px;
+      height: 820px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+.cta-section {
+  min-height: 30vh;
+  background: #f8f9fa; 
+}
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .mission-img {
+        height: 320px;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span class="me-2 d-inline-flex align-items-center justify-content-center"
+        style="background: linear-gradient(to right, #D29303, #f4b400); color:#fff; border-radius:50%; width:36px; height:36px;">
+        OP
+      </span>
+      <span>Oumra Prestige</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link active" style="color:#D29303;" href="apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="d-flex gap-2">
+        <a href="connexion.html" class="btn rounded-pill px-4" style="background:linear-gradient(to right,#D29303,#f4b400); color:#fff;">Connexion</a>
+        <a href="inscrire.html" class="btn rounded-pill px-4" style="background:linear-gradient(to right,#4F5B69,#929AA5); color:#fff;">S’inscrire</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main >
+  <div class="bande py-5 text-center text-white"
+    style="height:12rem; background:linear-gradient(to right,#D29303,#f4b400);">
+    <h2>À propos de Oumra Prestige</h2>
+    <p>Votre partenaire de confiance depuis plus de 10 ans</p>
+  </div>
+  <!-- SECTION MISSION -->
+  <section class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-12 col-md-6">
+        <h4 class="fw-bold mb-4">Notre Mission</h4>
+        <p>Chez Oumra Prestige, notre mission est d'offrir à chaque pèlerin une expérience spirituelle exceptionnelle et mémorable.</p>
+        <p>Depuis notre création, nous avons accompagné des milliers de fidèles dans leur quête spirituelle, avec un service de qualité supérieure.</p>
+        <p>Notre équipe d'experts passionnés veille à faire de votre Oumra un moment de paix et de recueillement profond.</p>
+      </div>
+      <div class="col-12 col-md-6 d-flex justify-content-center">
+        <img src="kaaba-histoire.jpg" alt="Kaaba" class="img-fluid mission-img">
+      </div>
+    </div>
+  </section>
+<section class="bloc">
+<div class="container my-5">
+  <h2 class="text-center fw-bold mb-5 p-4">Nos valeurs Fondamentales</h2>
+  <div class="carte row g-4">
+    <!-- Carte 1 -->
+    <div class="carte col-md-4">
+      <div class="card h-100 shadow-sm border-0"  style=" background: linear-gradient(to right, #FEFDEE, #FEFEFE);">
+        <div class="card-body">
+          <div class="mb-3">
+               <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #D29303, #f4b400);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"> <i class="bi bi-globe-americas-fill" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Bienveillance</h5>
+          <p class="text-muted">Nous traitons chaque pélerin avec respect, compassion et attention particulière à ses besoins.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Carte 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0" style=" background: linear-gradient(to right, #F4FEF5, #FEFEFE);" >
+        <div class="card-body">
+          <div class="mb-3">
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #18ac4d, #1BBB55);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"><i class="bi bi-shield-check" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Excellence</h5>
+          <p class="text-muted"> Nous visons la perfection dans chaque détail de nos services pour garantir votre satisfaction totale.</p>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0" style=" background: linear-gradient(to right, #F4FEF5, #FEFEFE);" >
+        <div class="card-body">
+          <div class="mb-3">
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #18ac4d, #1BBB55);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"><i class="bi bi-shield-check" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Ponctualité</h5>
+          <p class="text-muted">Nous respectons scrupuleusement les horaires pour que votre voyage se déroule sans stress.</p>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0" style=" background: linear-gradient(to right, #F4FEF5, #FEFEFE);" >
+        <div class="card-body">
+          <div class="mb-3">
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #18ac4d, #1BBB55);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"><i class="bi bi-shield-check" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Accompagnement</h5>
+          <p class="text-muted">
+            Des guides expérimentés vous accompagnent et vous conseillent tout au long de votre sejour.
+          </p>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0" style=" background: linear-gradient(to right, #F4FEF5, #FEFEFE);" >
+        <div class="card-body">
+          <div class="mb-3">
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #18ac4d, #1BBB55);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"><i class="bi bi-shield-check" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Sécurité</h5>
+          <p class="text-muted">Votre Sécurité et votre bien être sont notre priorité absolue durant tout le voyage.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Carte 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0"  style=" background: linear-gradient(to right, #F4F9FD, #FEFEFE);">
+        <div class="card-body">
+          <div class="mb-3"> 
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #2E6DF1, #2D75F2);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"> <i class="bi bi-building" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Transparence</h5>
+          <p class="text-muted">Des tarifs, sans frais cachés, pour une confiance totale dans nos prestations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<div class="container-fluid py-5 text-white"
+     style="background:linear-gradient(to right,#D29303,#f4b400);">
+  <div class="container">
+    <div class="row text-center gy-4">
+      <div class="col-6 col-md-3">
+        <h3 class="fw-bold">10+</h3>
+        <p>Années d'expérience</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="fw-bold">5000+</h3>
+        <p>Pèlerins satisfaits</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="fw-bold">98%</h3>
+        <p>Taux de satisfaction</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="fw-bold">24/7</h3>
+        <p>Support client</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+  <div class="cta-section d-flex align-items-center justify-content-center text-center">
+  <div class="container">
+    <h2 class="mb-3">Prêt à commencer votre voyage spirituel ?</h2>
+    <p class="mb-4">Votre voyage spirituel vers La Mecque, organisé avec excellence</p>
+    <a href="#" class="btn rounded-pill px-4"
+       style="background: linear-gradient(to right, #D29303, #f4b400); color:#fff;">
+      Réserver votre Oumra
+    </a>
+  </div>
+</div>
+</main>
+<footer class="text-light pt-5" style="background-color:#0F1727;">
+  <div class="container">
+    <div class="row gy-4">
+
+      <div class="col-md-3">
+        <h5 style="color:#D29303;">Oumra Prestige</h5>
+        <p style="color:#979CA8;">Votre partenaire de confiance pour un voyage spirituel inoubliable.</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5>Liens rapides</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none" style="color:#979CA8;">Accueil</a></li>
+          <li><a href="#" class="text-decoration-none" style="color:#979CA8;">À propos</a></li>
+          <li><a href="#" class="text-decoration-none" style="color:#979CA8;">Réservation</a></li>
+          <li><a href="#" class="text-decoration-none" style="color:#979CA8;">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h5>Contact</h5>
+        <p style="color:#979CA8;"><i class="bi bi-geo-alt"></i> Niamey, Niger</p>
+        <p style="color:#979CA8;"><i class="bi bi-telephone"></i> +227 23 45 67 89</p>
+        <p style="color:#979CA8;"><i class="bi bi-envelope"></i> contact@oumraprestige.ne</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5>Suivez-nous</h5>
+        <div class="d-flex gap-2">
+          <a href="#" class="btn rounded-circle text-light" style="background:#202736;"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn rounded-circle text-light" style="background:#202736;"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="btn rounded-circle text-light" style="background:#202736;"><i class="fa-solid fa-camera"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary my-4">
+    <div class="text-center text-secondary pb-3">© 2024 Oumra Prestige</div>
+  </div>
+</footer>
+
+<!-- BOOTSTRAP JS (OBLIGATOIRE POUR MENU) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

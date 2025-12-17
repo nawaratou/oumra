@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Oumra Prestige</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {font-family: 'Inter', sans-serif;}
+    .navbar-brand span { font-weight: 700;}
+    .hero {
+      height: 100vh;
+      background: linear-gradient( rgba(0,0,0,0.45), rgba(0,0,0,0.45) ), url('omra.webp') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    .btn:hover{ transform: scale(1.03);}
+    .carte .card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+     cursor: pointer;
+    }
+    .carte .card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+  .testimonial-card {
+    border-radius: 14px;
+  }
+  .avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+    .hero p { font-size: 1.1rem; margin-top: 15px; }
+    @media (max-width: 768px) {.hero h1 { font-size: 2.2rem; }}
+  </style>
+</head>
+<body>
+    <header>
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+    <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #D29303, #f4b400);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"> OP</span>
+      <span>Oumra Prestige</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html" style="color: #D29303;">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex gap-2">
+  <a href="connexion.html" class="btn rounded-pill px-4"style="background: linear-gradient(to right, #D29303, #f4b400); color:#fff;"> Connexion</a>
+  <a href="inscrire.html" class="btn rounded-pill px-4" style="background: linear-gradient(to right, #4F5B69, #929AA5); color:#fff;">S’inscrire</a>
+</div>
+    </div>
+  </div>
+</nav>
+</header>
+<main>
+<section class="hero">
+  <div class="container">
+    <h1>Bienvenue chez Oumra Prestige</h1>
+    <p>Votre voyage spirituel vers La Mecque, organisé avec excellence</p>
+  <a href="#" class="btn rounded-pill px-4"style="background: linear-gradient(to right, #D29303, #f4b400); color:#fff;"> Réservation maintenant</a>
+  </div>
+</section>
+<div class="container my-5">
+  <h2 class="text-center fw-bold mb-5">Nos Services d'Excellence</h2>
+  <div class="carte row g-4">
+    <!-- Carte 1 -->
+    <div class="carte col-md-4">
+      <div class="card h-100 shadow-sm border-0"  style=" background: linear-gradient(to right, #FEFDEE, #FEFEFE);">
+        <div class="card-body">
+          <div class="mb-3">
+               <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #D29303, #f4b400);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"> <i class="bi bi-globe-americas-fill" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Formules Personnalisées</h5>
+          <p class="text-muted">
+            Des packages adaptés à vos besoins, du confort standard au prestige VIP.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Carte 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0" style=" background: linear-gradient(to right, #F4FEF5, #FEFEFE);" >
+        <div class="card-body">
+          <div class="mb-3">
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #18ac4d, #1BBB55);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"><i class="bi bi-shield-check" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Accompagnement Complet</h5>
+          <p class="text-muted">
+            Des guides expérimentés vous accompagnent tout au long de votre voyage spirituel.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Carte 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0"  style=" background: linear-gradient(to right, #F4F9FD, #FEFEFE);">
+        <div class="card-body">
+          <div class="mb-3"> 
+            <span class="me-2 d-inline-flex align-items-center justify-content-center"style=" background: linear-gradient(to right, #2E6DF1, #2D75F2);color: #fff;border-radius: 50%; width: 36px; height: 36px; font-weight: 600;"> <i class="bi bi-building" style="font-size: 25px;"></i></span>
+          </div>
+          <h5 class="fw-bold">Hôtels de Qualité</h5>
+          <p class="text-muted">
+            Hébergements confortables à proximité des lieux saints pour votre sérénité.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="testimonial-section py-5">
+  <div class="container-fluid">
+    <!-- Titre -->
+    <h2 class="text-center fw-bold mb-5">
+      Témoignages de nos Pèlerins
+    </h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Témoignage 1 -->
+      <div class="col-md-6">
+        <div class="card border-0 shadow-sm h-100 testimonial-card">
+          <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+              <div class="avatar bg-warning text-white me-3">FZ</div>
+              <div>
+                <h6 class="mb-0 fw-bold">Fatima Z.</h6>
+                <small class="text-muted">Mars 2024</small>
+              </div>
+            </div>
+
+            <p class="text-muted fst-italic mb-0">
+              "Une expérience inoubliable. L'organisation était parfaite et l'équipe très professionnelle.
+              Je recommande vivement Oumra Prestige."
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="col-md-6">
+        <div class="card border-0 shadow-sm h-100 testimonial-card">
+          <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+              <div class="avatar bg-success text-white me-3">AM</div>
+              <div>
+                <h6 class="mb-0 fw-bold">Ahmed M.</h6>
+                <small class="text-muted">Janvier 2024</small>
+              </div>
+            </div>
+
+            <p class="text-muted fst-italic mb-0">
+              "Merci à toute l'équipe pour ce voyage spirituel mémorable.
+              Tout était bien planifié, de l'hébergement aux transports."
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</div>
+ </main>
+<footer class="text-light pt-5"  style="background-color: #0F1727;">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-3">
+        <h5 class="fw-bold " style="color: #D29303;">Oumra Prestige</h5>
+        <p class=" mt-3"  style="color: #979CA8;">
+          Votre partenaire de confiance pour un voyage spirituel inoubliable vers La Mecque.
+        </p>
+      </div>
+      <div class="col-md-3">
+        <h5 class="fw-bold">Liens Rapides</h5>
+        <ul class="list-unstyled mt-3">
+          <li><a href="#" class=" text-decoration-none" style="color: #979CA8;">Accueil</a></li>
+          <li><a href="#" class="text-decoration-none" style="color: #979CA8;">À propos</a></li>
+          <li><a href="#" class="text-decoration-none" style="color: #979CA8;">Réservation</a></li>
+          <li><a href="#" class="text-decoration-none" style="color: #979CA8;">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5 class="fw-bold">Contact</h5>
+        <ul class="list-unstyled mt-3">
+          <li class="mb-2" style="color: #979CA8;">
+            <i class="bi bi-telephone me-2"></i> +227 23 45 67 89
+          </li>
+          <li class="mb-2"  style="color: #979CA8;">
+            <i class="bi bi-envelope me-2"></i> contact@oumraprestige.ne
+          </li>
+          <li  style="color: #979CA8;">
+            <i class="bi bi-geo-alt me-2"></i> Niamey, Niger
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5 class="fw-bold">Suivez-nous</h5>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="btn rounded-circle" style="background-color: #202736; color: #F4F9FD;">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="#" class="btn  rounded-circle" style="background-color: #202736; color: #F4F9FD;">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="#" class="btn rounded-circle" style="background-color: #202736; color: #F4F9FD;">
+            <i class="fa-solid fa-camera"></i>          
+        </a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary my-4">
+
+    <div class="text-center text-secondary pb-3">
+      © 2024 Oumra Prestige. Tous droits réservés.
+    </div>
+
+  </div>
+</footer> 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
